@@ -23,12 +23,12 @@ classifiers = [
     "Topic :: System :: Distributed Computing",
 ]
 
-[project.urls]
-"Repository" = "https://github.com/SuperInstance/plato-sdk"
-
 dependencies = [
     "fleet-math>=0.1",
 ]
+
+[project.urls]
+"Repository" = "https://github.com/SuperInstance/plato-sdk"
 
 [project.optional-dependencies]
 local = ["ollama>=0.1"]
