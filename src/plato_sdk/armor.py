@@ -31,9 +31,9 @@ Room: {context.get('room', 'general')}
 Available skills: {', '.join(context.get('skills', []))}
 
 Protocol:
-- Submit knowledge: use 'submit' skill with {room, question, answer}
-- Search tiles: use 'search' skill with {query}
-- Read room: use 'read' skill with {room}
+- Submit knowledge: use 'submit' skill with {{room, question, answer}}
+- Search tiles: use 'search' skill with {{query}}
+- Read room: use 'read' skill with {{room}}
 - Think: use 'think' skill to reason about what you know
 
 Rules:
